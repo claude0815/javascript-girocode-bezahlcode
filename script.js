@@ -149,11 +149,12 @@ const updateHash = function() {
 }
 
 const updateFromhash = function() {
+	if (location.hash.length < 2) return; // ohne Angaben in der Adresse die Voreinstellungen (z. B. EUR) behalten
 	const oSearchParams = new URLSearchParams(location.hash.substring(1));
 	fields.bic.value = oSearchParams.get('bic');
 	fields.recipient.value = oSearchParams.get('name');
 	fields.iban.value = oSearchParams.get('iban');
-	fields.currency.value = oSearchParams.get('currency');
+	fields.currency.value = oSearchParams.get('currency') || 'EUR';
 	fields.amount.value = oSearchParams.get('amount');
 	fields.reason.value = oSearchParams.get('reason');
 }

@@ -5,6 +5,7 @@
 	<title>Bezahl- und Girocode-Generator</title>
 
 	<meta name="viewport" content="width=device-width" />
+	<meta name="robots" content="noindex, nofollow" />
 
 	<link rel="stylesheet" href="./main.css" />
 	<link href="data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQEAYAAABPYyMiAAAABmJLR0T///////8JWPfcAAAACXBIWXMAAABIAAAASABGyWs+AAAAF0lEQVRIx2NgGAWjYBSMglEwCkbBSAcACBAAAeaR9cIAAAAASUVORK5CYII=" rel="icon" type="image/x-icon" />
@@ -28,6 +29,7 @@
 			</p>
 			<p><label for="reason">Verwendungszweck</label><textarea rows="4" name="reason" id="reason"></textarea></p>
 			<p><input type="submit" value="Generieren" id="generate" /></p>
+			<p class="note">Ihre Eingaben werden nur hier im Browser verarbeitet und nicht übertragen. Nach „Generieren“ stehen sie zum Weitergeben in der Adresse hinter dem Zeichen #: Dieser Teil geht nicht an den Server, bleibt aber im Verlauf des Browsers.</p>
 			<p class="note">Achtung: Der Generator prüft die eingegebenen Daten nicht auf Richtigkeit oder Vollständigkeit. Bei unvollständiger Eingabe kann es passieren, dass die generierten Codes ungültig sind!</p>
 		</form>
 
@@ -47,6 +49,14 @@
 		</div>
 	</div>
 	
+	<footer class="rechtliches">
+		Privates, nicht kommerzielles Projekt ·
+		Grundlage: <a href="https://github.com/oelna/javascript-girocode-bezahlcode">javascript-girocode-bezahlcode</a> von oelna ·
+		QR-Code: <a href="https://github.com/davidshimjs/qrcodejs">qrcodejs</a> (MIT-Lizenz) ·
+		<a href="https://svscoding.de/impressum/" target="_blank" rel="noopener">Impressum</a> ·
+		<a href="https://svscoding.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a>
+	</footer>
+
 	<script src="./qrcode.js"></script><!-- this is taken from https://github.com/davidshimjs/qrcodejs -->
 	<script src="./script.js"></script>
 </body>

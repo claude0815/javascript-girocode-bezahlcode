@@ -3,7 +3,7 @@
 }
 
 html {
-	font: 100%/1.4 --system-ui, Helvetica, Arial, sans-serif;
+	font: 100%/1.4 system-ui, Helvetica, Arial, sans-serif;
 }
 
 body {
@@ -130,4 +130,17 @@ body {
 	#container #codes > div {
 		width: 50%;
 	}
+}
+
+/* Rechtliches: dezent unter dem Inhalt */
+.rechtliches {
+	margin-top: 2em;
+	padding-top: 0.75em;
+	border-top: 1px solid #ddd;
+	font-size: 0.85rem;
+	color: #555;
+}
+
+.rechtliches a {
+	color: inherit;
 }
